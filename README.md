@@ -74,15 +74,12 @@ Physics programming demands balancing absolute mathematical accuracy, tight hard
 
 ## Engine Demonstrations
 
-### Live Simulation Recordings
+###  Simulation Recordings
 
 <table width="100%">
   <tr>
     <td width="50%" align="center">
       <video src="https://github.com/user-attachments/assets/79a3c5a0-674c-4334-85a3-12720616c2eb" controls width="100%"></video>
-    </td>
-    <td width="50%" align="center">
-      <video src="https://github.com/user-attachments/assets/c327a904-112f-4074-bc61-7351b1228f51" controls width="100%"></video>
     </td>
   </tr>
 </table>
